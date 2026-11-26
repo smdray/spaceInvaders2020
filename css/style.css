@@ -1,0 +1,56 @@
+/* Design de mon application */
+html,
+body {
+    height: 100%;
+    overflow: hidden;
+    background: #fff;
+    font-family: 'Dosis', sans-serif !important;
+    color: #6f6964;
+    height: 100%;
+}
+
+html {
+    overflow: unset;
+}
+
+body {
+    font-size: 16px !important;
+}
+
+.application {
+    min-height: 90%;
+}
+
+.home.application {
+    background: url("../img/4_cahier.png") no-repeat center fixed;
+    background-size: cover;
+    height: 100%;
+}
+
+.home.container {
+    height: 100%;
+    vertical-align: middle;
+}
+
+a {
+    color: #d75726;
+
+}
+
+a:hover {
+    color: #d75726;
+    text-decoration: underline;
+}
+
+.application_container p {
+    padding: 0 5px;
+}
+
+#landing-txt {
+    font-size: 20px;
+    padding: 6px;
+    margin-top: 10px;
+    background-color: #eceff7;
+    border: 1px solid #dcdcdc;
+    border-radius: 6px;
+}
